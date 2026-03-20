@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfLek xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Lek>
+    <Id>0</Id>
+    <Naziv>Brufen</Naziv>
+    <Kategorija>Analgetik</Kategorija>
+    <Kolicina>4</Kolicina>
+  </Lek>
+  <Lek>
+    <Id>1</Id>
+    <Naziv>Brufen</Naziv>
+    <Kategorija>Analgetik</Kategorija>
+    <Kolicina>4</Kolicina>
+  </Lek>
+  <Lek>
+    <Id>3</Id>
+    <Naziv>TylolHot</Naziv>
+    <Kategorija>Kombinovani</Kategorija>
+    <Kolicina>4</Kolicina>
+  </Lek>
+  <Lek>
+    <Id>5</Id>
+    <Naziv>Aspirin</Naziv>
+    <Kategorija>Seka Aleksic</Kategorija>
+    <Kolicina>1</Kolicina>
+  </Lek>
+  <Lek>
+    <Id>7</Id>
+    <Naziv>Bromazepam</Naziv>
+    <Kategorija>Smirenje</Kategorija>
+    <Kolicina>8</Kolicina>
+  </Lek>
+  <Lek>
+    <Id>8</Id>
+    <Naziv>Nimulid</Naziv>
+    <Kategorija>Antidepresiv</Kategorija>
+    <Kolicina>3</Kolicina>
+  </Lek>
+  <Lek>
+    <Id>10</Id>
+    <Naziv>Nbt</Naziv>
+    <Kategorija>nbt</Kategorija>
+    <Kolicina>7</Kolicina>
+  </Lek>
+</ArrayOfLek>

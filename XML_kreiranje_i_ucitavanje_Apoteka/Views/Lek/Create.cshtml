@@ -1,0 +1,38 @@
+﻿@model XML_kreiranje_i_ucitavanje_Apoteka.Models.Lek
+
+@{
+    ViewBag.Title = "Unos leka";
+}
+
+<h2 class="my-4">Unos leka</h2>
+
+
+@using (Html.BeginForm())
+{
+    <div class="form-group mb-3">
+        @Html.LabelFor(m => m.Id, htmlAttributes: new { @class = "form-label" })
+        @Html.TextBoxFor(m => m.Id, new { type = "number", placeholder = "Unesite ID leka" })
+    </div>
+
+    <div class="form-group mb-3">
+        @Html.LabelFor(m => m.Naziv, htmlAttributes: new { @class = "form-label" })
+        @Html.TextBoxFor(m => m.Naziv, new { placeholder = "Unesite naziv leka" })
+    </div>
+
+    <div class="form-group mb-3">
+        @Html.LabelFor(m => m.Kategorija, htmlAttributes: new { @class = "form-label" })
+        @Html.TextBoxFor(m => m.Kategorija, new { placeholder = "Unesite kategoriju" })
+    </div>
+
+    <div class="form-group mb-3">
+        @Html.LabelFor(m => m.Kolicina, htmlAttributes: new { @class = "form-label" })
+        @Html.TextBoxFor(m => m.Kolicina, new { type = "number", placeholder = "Unesite količinu" })
+    </div>
+
+    <button type="submit" class="btn btn-primary">Sačuvaj</button>
+}
+
+@if (ViewBag.Poruka != null)
+{
+    <div class="alert alert-success mt-3">@ViewBag.Poruka</div>
+}
